@@ -17,3 +17,5 @@
 # Comments/Import
 * Mô tả chức năng của function hoặc class
 * Nếu có sử dụng thuật toán, thì mô tả rõ ràng thuật toán
+![image](https://github.com/huudongg25/project-movie-online/assets/91020137/0e5c6dce-42f3-473c-a2cb-d222bd1ee128)
+

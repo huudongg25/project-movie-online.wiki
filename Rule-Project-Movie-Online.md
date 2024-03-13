@@ -14,6 +14,9 @@
 # Đặt tên class
 * Tên phải đúng theo kiểu PascalCase
 * Tên phải có ý nghĩa
+# Khai báo biến
+* Chỉ dùng **let** và **const** để khai báo biến.
+* Dùng **const** khai báo cho **Array**, **Object** và **Arrow function**
 # Comments/Import
 * Mô tả chức năng của function hoặc class
 * Nếu có sử dụng thuật toán, thì mô tả rõ ràng thuật toán

@@ -17,6 +17,8 @@
 # Khai báo biến
 * Chỉ dùng **let** và **const** để khai báo biến cục bộ.
 * Dùng **const** khai báo cho **Array**, **Object** và **Arrow function**
+# Braces
+* các lệnh (i.e. if, else, for, do, while, as well as any others) bắt buộc phải có { }, không viết tắt.
 # Comments/Import
 * Mô tả chức năng của function hoặc class
 * Nếu có sử dụng thuật toán, thì mô tả rõ ràng thuật toán
